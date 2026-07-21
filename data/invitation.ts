@@ -1,10 +1,10 @@
 export const invitation = {
   couple: {
-    groom: "Veer",
+    groom: "June",
     bride: "Zara",
-    jointName: "Veer & Zara",
-    groomDetails: ["Son of Mr. & Mrs. Khan", "M.Tech, PhD", "Software Engineer"],
-    brideDetails: ["Daughter of Mr. & Mrs. Pathan", "B.Tech, MBA", "Advocate, High Court"],
+    jointName: "June & Zara",
+    groomDetails: ["Son of Mr. & Mrs. Tom", "M.Tech, PhD", "Software Engineer"],
+    brideDetails: ["Daughter of Mr. & Mrs. Paul", "B.Tech, MBA", "Advocate, High Court"],
     groomProfile: "Measured, warm, and quietly devoted. Veer brings calm to every room he enters.",
     brideProfile: "Graceful, brilliant, and full of light. Zara turns ordinary moments into memories.",
   },
@@ -13,8 +13,8 @@ export const invitation = {
   displayTime: "5:30 PM onward",
   venue: {
     name: "The Leela Palace",
-    city: "Udaipur, Rajasthan",
-    address: "Lake Pichola Road, Udaipur, Rajasthan 313001",
+    city: "Pala , Kottayam",
+    address: "Mutholy, Pala, Kottayam, Kerala 686573, India",
   },
   story: [
     {
@@ -52,16 +52,16 @@ export const invitation = {
   ],
   gallery: [
     {
-      title: "Palace Garden",
-      image: "/assets/palace-arch-background.png",
+      title: "The couple",
+      image: "/https://i.pinimg.com/vwebp/736x/c7/df/04/c7df04506a4ff18e8484aba22c33e290.webp",
     },
     {
-      title: "Handmade Paper",
-      image: "/assets/paper-background.png",
+      title: "The love story",
+      image: "/https://i.pinimg.com/vwebp/736x/bb/a7/e3/bba7e3891800259b2c286619e46b7ae0.webp",
     },
     {
-      title: "Floral Welcome",
-      image: "/assets/floral-left.png",
+      title: "Proposal",
+      image: "/https://i.pinimg.com/vwebp/1200x/08/30/00/083000578d1b0afa4568d3b20383b244.webp/",
     },
   ],
 } as const;
