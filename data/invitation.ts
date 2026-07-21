@@ -53,15 +53,15 @@ export const invitation = {
   gallery: [
     {
       title: "The couple",
-      image: "/https://i.pinimg.com/vwebp/736x/c7/df/04/c7df04506a4ff18e8484aba22c33e290.webp",
+      image: "/assets/couple.webp",
     },
     {
       title: "The love story",
-      image: "/https://i.pinimg.com/vwebp/736x/bb/a7/e3/bba7e3891800259b2c286619e46b7ae0.webp",
+      image: "/assets/lovestory.webp",
     },
     {
       title: "Proposal",
-      image: "/https://i.pinimg.com/vwebp/1200x/08/30/00/083000578d1b0afa4568d3b20383b244.webp/",
+      image: "/assets/propsal.jpeg",
     },
   ],
 } as const;
