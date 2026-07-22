@@ -1,8 +1,8 @@
 export const invitation = {
   couple: {
-    groom: "June",
+    groom: "Jude",
     bride: "Zara",
-    jointName: "June & Zara",
+    jointName: "Jude & Zara",
     groomDetails: ["Son of Mr. & Mrs. Tom", "M.Tech, PhD", "Software Engineer"],
     brideDetails: ["Daughter of Mr. & Mrs. Paul", "B.Tech, MBA", "Advocate, High Court"],
     groomProfile: "Measured, warm, and quietly devoted. Veer brings calm to every room he enters.",
